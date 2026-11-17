@@ -48,7 +48,7 @@
     "cmdk": "^0.2.0",
     "convex": "^1.13.2",
     "date-fns": "^2.30.0",
-    "langchain": "^0.2.11",
+    "langchain": "0.2.11",
     "modern-async": "^1.1.4",
     "openai": "^4.19.0",
     "react": "^18.2.0",
