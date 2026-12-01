@@ -7,7 +7,7 @@ import { ConvexChatMessageHistory } from "@langchain/community/stores/message/co
 import { ConvexVectorStore } from "@langchain/community/vectorstores/convex";
 import { internalAction } from "./_generated/server";
 
-const OPENAI_MODEL = "gpt-3.5-turbo";
+const OPENAI_MODEL = "gpt-6-luna";
 
 export const answer = internalAction({
   args: {
